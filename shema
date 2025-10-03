@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Сетевая схема" id="0">
+    <mxGraphModel dx="1426" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- WAN Cloud -->
+        <mxCell id="wan" value="&lt;b&gt;WAN&lt;br&gt;Провайдер&lt;/b&gt;&lt;br&gt;172.16.2.2/30" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="100" y="150" width="120" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Router -->
+        <mxCell id="router" value="&lt;b&gt;Cisco ISR 4331&lt;/b&gt;" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMTUiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0id2hpdGUiLz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry x="300" y="140" width="100" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Switch -->
+        <mxCell id="switch" value="&lt;b&gt;Cisco Catalyst 2960&lt;/b&gt;" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMTUiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0id2hpdGUiLz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry x="300" y="280" width="100" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- VLAN 10 Block -->
+        <mxCell id="vlan10_block" value="&lt;b&gt;VLAN10 - Office&lt;/b&gt;&lt;br&gt;10.2.1.0/24" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="100" y="400" width="150" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- VLAN 20 Block -->
+        <mxCell id="vlan20_block" value="&lt;b&gt;VLAN20 - Guest&lt;/b&gt;&lt;br&gt;10.2.2.0/25" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="450" y="400" width="150" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Hosts VLAN10 -->
+        <mxCell id="hosts_vlan10" value="&lt;b&gt;13 APM&lt;/b&gt;&lt;br&gt;VLAN10&lt;br&gt;GW: 10.2.1.1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9IiM0M0E0RjUiLz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry x="120" y="500" width="80" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Hosts VLAN20 -->
+        <mxCell id="hosts_vlan20" value="&lt;b&gt;12 APM&lt;/b&gt;&lt;br&gt;VLAN20&lt;br&gt;GW: 10.2.2.1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9IiM0M0E0RjUiLz48L3N2Zz4=;" vertex="1" parent="1">
+          <mxGeometry x="500" y="500" width="80" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Connections -->
+        <mxCell id="conn1" value="&lt;b&gt;Gig0/0/0&lt;br&gt;172.16.2.1/30&lt;/b&gt;" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="wan" target="router">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="220" y="190" as="sourcePoint"/>
+            <mxPoint x="300" y="190" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="conn2" value="&lt;b&gt;Gig0/0/1&lt;br&gt;Trunk 802.1Q&lt;br&gt;VLAN10,20&lt;/b&gt;" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="router" target="switch">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="220" as="sourcePoint"/>
+            <mxPoint x="350" y="280" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="conn3" value="&lt;b&gt;Access&lt;br&gt;VLAN10&lt;/b&gt;" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="switch" target="vlan10_block">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="320" as="sourcePoint"/>
+            <mxPoint x="175" y="400" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="conn4" value="&lt;b&gt;Access&lt;br&gt;VLAN20&lt;/b&gt;" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="switch" target="vlan20_block">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="320" as="sourcePoint"/>
+            <mxPoint x="525" y="400" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Configuration Legend -->
+        <mxCell id="legend" value="&lt;b&gt;Конфигурация сети:&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Межвлановый роутинг: &lt;b&gt;Router-on-a-stick&lt;/b&gt;&lt;br&gt;• Subinterfaces: Gig0/0/1.10, Gig0/0/1.20&lt;br&gt;• Транк протокол: &lt;b&gt;802.1Q&lt;/b&gt;&lt;br&gt;• Всего APM: &lt;b&gt;25&lt;/b&gt; (13+12)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#cccccc;" vertex="1" parent="1">
+          <mxGeometry x="500" y="100" width="200" height="150" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
