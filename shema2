@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Сетевая схема" id="0">
+    <mxGraphModel dx="1426" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- WAN Cloud -->
+        <mxCell id="wan" value="WAN Провайдер&#xa;172.16.2.2/30" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="100" width="120" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Router Cisco ISR 4331 -->
+        <mxCell id="router" value="Cisco ISR 4331" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMTUiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0id2hpdGUiLz48L3N2Zz4=;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="90" width="80" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Switch Cisco Catalyst 2960 -->
+        <mxCell id="switch" value="Cisco Catalyst 2960" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMTUiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0id2hpdGUiLz48L3N2Zz4=;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="220" width="80" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Computers for VLAN10 -->
+        <mxCell id="pc1" value="PC-1&#xa;10.2.1.10/24&#xa;GW: 10.2.1.1" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMzUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNDNBNEY1Ii8+PC9zdmc+;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="400" width="60" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc2" value="PC-2&#xa;10.2.1.11/24&#xa;GW: 10.2.1.1" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMzUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNDNBNEY1Ii8+PC9zdmc+;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="180" y="400" width="60" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc3" value="PC-3&#xa;10.2.1.12/24&#xa;GW: 10.2.1.1" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMzUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNDNBNEY1Ii8+PC9zdmc+;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="480" width="60" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="dots1" value="+10 APM..." style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="480" width="80" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Computers for VLAN20 -->
+        <mxCell id="pc20" value="PC-13&#xa;10.2.2.10/25&#xa;GW: 10.2.2.1" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMzUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNDNBNEY1Ii8+PC9zdmc+;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="450" y="400" width="60" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc21" value="PC-14&#xa;10.2.2.11/25&#xa;GW: 10.2.2.1" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMzUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNDNBNEY1Ii8+PC9zdmc+;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="530" y="400" width="60" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc22" value="PC-15&#xa;10.2.2.12/25&#xa;GW: 10.2.2.1" style="shape=image;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MCA1MCI+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIGZpbGw9IiM0M0E0RjUiLz48cmVjdCB4PSIxNSIgeT0iMzUiIHdpZHRoPSIyMCIgaGVpZ2h0PSI1IiBmaWxsPSIjNDNBNEY1Ii8+PC9zdmc+;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;" vertex="1" parent="1">
+          <mxGeometry x="450" y="480" width="60" height="60" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="dots2" value="+9 APM..." style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="480" width="80" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- VLAN Labels -->
+        <mxCell id="vlan10" value="VLAN10 - Office&#xa;10.2.1.0/24" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="80" y="350" width="120" height="40" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="vlan20" value="VLAN20 - Guest&#xa;10.2.2.0/25" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="430" y="350" width="120" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Connections -->
+        <!-- WAN to Router -->
+        <mxCell id="conn1" value="Gig0/0/0&#xa;172.16.2.1/30" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="wan" target="router">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="140" as="sourcePoint"/>
+            <mxPoint x="250" y="140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Router to Switch -->
+        <mxCell id="conn2" value="Gig0/0/1&#xa;Trunk 802.1Q&#xa;VLAN10,20" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="router" target="switch">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="170" as="sourcePoint"/>
+            <mxPoint x="290" y="220" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Switch to VLAN10 Computers -->
+        <mxCell id="conn3" value="Access&#xa;VLAN10" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="switch" target="vlan10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="260" as="sourcePoint"/>
+            <mxPoint x="140" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Switch to VLAN20 Computers -->
+        <mxCell id="conn4" value="Access&#xa;VLAN20" style="endArrow=classic;startArrow=classic;html=1;rounded=0;labelBackgroundColor=white;" edge="1" parent="1" source="switch" target="vlan20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="260" as="sourcePoint"/>
+            <mxPoint x="490" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Legend -->
+        <mxCell id="legend" value="Конфигурация сети:&#xa;&#xa;• Межвлановый роутинг: Router-on-a-stick&#xa;• Subinterfaces: Gig0/0/1.10, Gig0/0/1.20&#xa;• Транк протокол: 802.1Q&#xa;• Всего APM: 25 (13+12)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#cccccc;" vertex="1" parent="1">
+          <mxGeometry x="500" y="50" width="200" height="140" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
