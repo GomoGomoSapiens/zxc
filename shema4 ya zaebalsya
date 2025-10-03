@@ -1,0 +1,167 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Сетевая схема" id="0">
+    <mxGraphModel dx="1426" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- ========== WAN SECTION ========== -->
+        <mxCell id="wan" value="<b>WAN Провайдер</b><br>172.16.2.2/30" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="100" width="120" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- ========== ROUTER SECTION ========== -->
+        <mxCell id="router" value="<b>Cisco ISR 4331</b>" style="shape=mxgraph.cisco.routers.router;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="80" width="90" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- Router Interfaces -->
+        <mxCell id="router_wan" value="<b>Gig0/0/0</b><br>172.16.2.1/30<br>→ WAN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="70" width="110" height="45" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="router_lan" value="<b>Gig0/0/1</b><br>Trunk 802.1Q<br>VLAN10,20 → Switch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="125" width="110" height="45" as="geometry"/>
+        </mxCell>
+        
+        <!-- ========== SWITCH SECTION ========== -->
+        <mxCell id="switch" value="<b>Cisco Catalyst 2960</b>" style="shape=mxgraph.cisco.switches.workgroup_switch;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="220" width="90" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- Switch Interfaces -->
+        <mxCell id="switch_trunk" value="<b>Gi0/1</b><br>Trunk 802.1Q<br>→ Router" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="210" width="100" height="40" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="switch_vlan10" value="<b>Gi0/2-14</b><br>Access VLAN10<br>→ 13 APM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="255" width="100" height="40" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="switch_vlan20" value="<b>Gi0/15-26</b><br>Access VLAN20<br>→ 12 APM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="350" y="300" width="100" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- ========== VLAN 10 SECTION ========== -->
+        <mxCell id="vlan10_label" value="<b>VLAN10 - Office</b><br>10.2.1.0/24" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="50" y="350" width="140" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- VLAN10 Computers -->
+        <mxCell id="pc1" value="<b>PC-1</b><br>10.2.1.10/24<br>GW: 10.2.1.1" style="shape=mxgraph.cisco.computers_and_peripherals.workstation;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="70" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc2" value="<b>PC-2</b><br>10.2.1.11/24<br>GW: 10.2.1.1" style="shape=mxgraph.cisco.computers_and_peripherals.workstation;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="420" width="70" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc3" value="<b>PC-3</b><br>10.2.1.12/24<br>GW: 10.2.1.1" style="shape=mxgraph.cisco.computers_and_peripherals.workstation;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="510" width="70" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="dots1" value="<b>+10 APM</b><br>VLAN10" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="510" width="80" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- ========== VLAN 20 SECTION ========== -->
+        <mxCell id="vlan20_label" value="<b>VLAN20 - Guest</b><br>10.2.2.0/25" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="480" y="350" width="140" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- VLAN20 Computers -->
+        <mxCell id="pc20" value="<b>PC-13</b><br>10.2.2.10/25<br>GW: 10.2.2.1" style="shape=mxgraph.cisco.computers_and_peripherals.workstation;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="490" y="420" width="70" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc21" value="<b>PC-14</b><br>10.2.2.11/25<br>GW: 10.2.2.1" style="shape=mxgraph.cisco.computers_and_peripherals.workstation;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="580" y="420" width="70" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="pc22" value="<b>PC-15</b><br>10.2.2.12/25<br>GW: 10.2.2.1" style="shape=mxgraph.cisco.computers_and_peripherals.workstation;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="490" y="510" width="70" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="dots2" value="<b>+9 APM</b><br>VLAN20" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#666666;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="580" y="510" width="80" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- ========== CONNECTIONS ========== -->
+        <!-- WAN to Router -->
+        <mxCell id="conn1" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#0066CC;" edge="1" parent="1" source="wan" target="router">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="140" as="sourcePoint"/>
+            <mxPoint x="250" y="140" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Router to Switch -->
+        <mxCell id="conn2" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#0066CC;" edge="1" parent="1" source="router" target="switch">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="295" y="170" as="sourcePoint"/>
+            <mxPoint x="295" y="220" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Switch to VLAN10 -->
+        <mxCell id="conn3" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#82b366;" edge="1" parent="1" source="switch" target="vlan10_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="265" as="sourcePoint"/>
+            <mxPoint x="120" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Switch to VLAN20 -->
+        <mxCell id="conn4" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=2;strokeColor=#d6b656;" edge="1" parent="1" source="switch" target="vlan20_label">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="265" as="sourcePoint"/>
+            <mxPoint x="550" y="350" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- VLAN10 to Computers -->
+        <mxCell id="conn5" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=1;strokeColor=#82b366;" edge="1" parent="1" source="vlan10_label" target="pc1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="400" as="sourcePoint"/>
+            <mxPoint x="95" y="420" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- VLAN20 to Computers -->
+        <mxCell id="conn6" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;strokeWidth=1;strokeColor=#d6b656;" edge="1" parent="1" source="vlan20_label" target="pc20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="550" y="400" as="sourcePoint"/>
+            <mxPoint x="525" y="420" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ========== CONFIGURATION LEGEND ========== -->
+        <mxCell id="legend" value="<b>КОНФИГУРАЦИЯ СЕТИ</b><br><br>" 
+                style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#cccccc;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="500" y="50" width="200" height="120" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="config1" value="• <b>Межвлановый роутинг:</b><br>  Router-on-a-stick" 
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="180" width="180" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="config2" value="• <b>Subinterfaces:</b><br>  Gig0/0/1.10 (VLAN10)<br>  Gig0/0/1.20 (VLAN20)" 
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="215" width="180" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="config3" value="• <b>Транк протокол:</b><br>  802.1Q" 
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="270" width="180" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="config4" value="• <b>Всего APM:</b><br>  25 (13 VLAN10 + 12 VLAN20)" 
+                style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="305" width="180" height="30" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
